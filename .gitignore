@@ -1,0 +1,7 @@
+*.o
+*.elf
+*.iso
+*.img
+*.bin
+__pycache__/
+.DS_Store
