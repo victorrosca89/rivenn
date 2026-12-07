@@ -1,0 +1,4 @@
+# RIVEN OS example application
+print RIVEN SERVER CONSOLE
+print Hello from your first .riv program!
+print This runs inside the built-in RIVEN runtime.
